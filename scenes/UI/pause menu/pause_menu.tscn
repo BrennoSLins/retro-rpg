@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://we0ovcngbs2l"]
+
+[ext_resource type="Script" uid="uid://c0f4irnel2dhp" path="res://scripts/UI/Pause/pause_menu.gd" id="1_2giwy"]
+[ext_resource type="Theme" uid="uid://pgl81eybowfs" path="res://button_theme.tres" id="1_67lsw"]
+[ext_resource type="FontFile" uid="uid://bvj13byb8di4a" path="res://fonts/PixelOperator8.ttf" id="4_jf08m"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bhunq"]
+font = ExtResource("4_jf08m")
+font_size = 50
+
+[node name="PauseMenu" type="Control" unique_id=1550412736]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_2giwy")
+
+[node name="ButtonsAndHeroes" type="HBoxContainer" parent="." unique_id=2030174165]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button Containers" type="VBoxContainer" parent="ButtonsAndHeroes" unique_id=1670016840]
+custom_minimum_size = Vector2(319, 1076)
+layout_mode = 2
+theme = ExtResource("1_67lsw")
+
+[node name="Equip" type="Button" parent="ButtonsAndHeroes/Button Containers" unique_id=688947542]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme = ExtResource("1_67lsw")
+toggle_mode = true
+text = "Equip"
+
+[node name="Skills" type="Button" parent="ButtonsAndHeroes/Button Containers" unique_id=1367373654]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme = ExtResource("1_67lsw")
+toggle_mode = true
+text = "Skills
+"
+
+[node name="Items" type="Button" parent="ButtonsAndHeroes/Button Containers" unique_id=1931425786]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme = ExtResource("1_67lsw")
+toggle_mode = true
+text = "Items
+"
+
+[node name="Status" type="Button" parent="ButtonsAndHeroes/Button Containers" unique_id=244547545]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme = ExtResource("1_67lsw")
+toggle_mode = true
+text = "Status
+"
+
+[node name="Leave" type="Button" parent="ButtonsAndHeroes/Button Containers" unique_id=1227754394]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme = ExtResource("1_67lsw")
+text = "Leave"
+
+[node name="Party Members" type="HBoxContainer" parent="ButtonsAndHeroes" unique_id=883219532]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InfoContainer" type="PanelContainer" parent="ButtonsAndHeroes/Party Members" unique_id=1335340192]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/InfoContainer" unique_id=1710625978]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ButtonsAndHeroes/Party Members/InfoContainer/VBoxContainer" unique_id=1047566671]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_bhunq")
+
+[node name="Label2" type="Label" parent="ButtonsAndHeroes/Party Members/InfoContainer/VBoxContainer" unique_id=1811150360]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_bhunq")
+
+[node name="Label3" type="Label" parent="ButtonsAndHeroes/Party Members/InfoContainer/VBoxContainer" unique_id=1388365222]
+layout_mode = 2
+text = "Items disponíveis"
+label_settings = SubResource("LabelSettings_bhunq")
+
+[connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Equip" to="." method="_on_equip_toggled"]
+[connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Skills" to="." method="_on_skills_toggled"]
+[connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Items" to="." method="_on_items_toggled"]
+[connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Status" to="." method="_on_status_toggled"]
+[connection signal="pressed" from="ButtonsAndHeroes/Button Containers/Leave" to="." method="_on_leave_pressed"]

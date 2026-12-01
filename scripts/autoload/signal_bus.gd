@@ -28,6 +28,12 @@ signal update_player_stats(hero: Dictionary)
 @warning_ignore('unused_signal')
 signal call_upgrade_screen(hero: HeroData)
 
+@warning_ignore('unused_signal')
+signal scene_transition(scene_path: String, spawn: Vector2)
+
+@warning_ignore('unused_signal')
+signal call_pause_screen()
+
 # Player node
 var player : CharacterBody2D
 
@@ -52,7 +58,7 @@ var scenarios = [
 		"id": "c1_huntingseason",
 		"name": "Hunting Season",
 		"description": "Join the ongoing hunt for Boars",
-		"scene": preload("res://scenes/maps/open_forest.tscn"),
+		"scene": "",
 		"image": preload("uid://jw5u3dl61ltx"),
 		"combatroad": "",
 		"combatbg": "",

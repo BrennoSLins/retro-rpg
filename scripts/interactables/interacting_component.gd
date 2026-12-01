@@ -19,8 +19,19 @@ func _input(event: InputEvent) -> void:
 func _process(_delta: float) -> void:
 	if current_interactions and can_interact:
 		current_interactions.sort_custom(_sort_by_nearest)
-		if current_interactions[0].is_interactable:
+		
+		# Normal interaction
+		if current_interactions[0].is_interactable and not current_interactions[0].interact_name == "combat": 
 			interact_label.show()
+		
+		# Combat interaction (starts upon approaching)
+		elif current_interactions[0].is_interactable and current_interactions[0].interact_name == "combat":
+			can_interact = false
+			interact_label.hide()
+			
+			await current_interactions[0].interact.call()
+			can_interact = true
+		
 	else:
 		interact_label.hide()
 

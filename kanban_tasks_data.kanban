@@ -14,7 +14,8 @@
 				"84c14afa-fe7f-4fbc-aabb-ae65f0c2f845",
 				"f9d6e991-1e21-4219-a47b-2201e3739ced",
 				"750d03b9-250e-4efe-b056-4a188faedbb8",
-				"ea8d78dc-f41a-4ae6-a631-fb8a1abc1026"
+				"ea8d78dc-f41a-4ae6-a631-fb8a1abc1026",
+				"1d0c9672-d66d-4c30-b5b9-bd057ecc4125"
 			]
 		},
 		{
@@ -30,7 +31,8 @@
 			"tasks": [
 				"72f5fc23-d160-4f1d-9a02-866dd443ef7e",
 				"0a46007f-59b2-4c1b-b6de-2d86a2506f78",
-				"a9389b4b-6c6d-43c6-9dd9-af273741db55"
+				"a9389b4b-6c6d-43c6-9dd9-af273741db55",
+				"d90db061-6f34-4ae2-bc38-be29120ff413"
 			]
 		}
 	],
@@ -56,6 +58,10 @@
 				{
 					"details": "Dialog choices",
 					"done": true
+				},
+				{
+					"details": "Fix more than 4 item display in combat",
+					"done": false
 				}
 			]
 		},
@@ -139,7 +145,7 @@
 			"steps": [
 				{
 					"details": "Fix the shit code that i did",
-					"done": false
+					"done": true
 				},
 				{
 					"details": "Draw camp map",
@@ -176,6 +182,20 @@
 		{
 			"uuid": "72f5fc23-d160-4f1d-9a02-866dd443ef7e",
 			"title": "Finish Sticky Caves (again)",
+			"description": "",
+			"category": "69724394-8e1f-435a-9340-49ac80352512",
+			"steps": []
+		},
+		{
+			"uuid": "d90db061-6f34-4ae2-bc38-be29120ff413",
+			"title": "Fix scene change system",
+			"description": "",
+			"category": "69724394-8e1f-435a-9340-49ac80352512",
+			"steps": []
+		},
+		{
+			"uuid": "1d0c9672-d66d-4c30-b5b9-bd057ecc4125",
+			"title": "Equipment system",
 			"description": "",
 			"category": "69724394-8e1f-435a-9340-49ac80352512",
 			"steps": []

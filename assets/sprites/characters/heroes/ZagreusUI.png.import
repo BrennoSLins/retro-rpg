@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1oorhn263idc"
-path="res://.godot/imported/tilemap Tiny Battle.png-58fb483e70dbacd41eeaf829c05c5a58.ctex"
+uid="uid://b8lgqlyqqj5ow"
+path="res://.godot/imported/ZagreusUI.png-231b28f9f801c068dba32653313b6640.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilemaps/tilemap Tiny Battle.png"
-dest_files=["res://.godot/imported/tilemap Tiny Battle.png-58fb483e70dbacd41eeaf829c05c5a58.ctex"]
+source_file="res://assets/sprites/characters/heroes/ZagreusUI.png"
+dest_files=["res://.godot/imported/ZagreusUI.png-231b28f9f801c068dba32653313b6640.ctex"]
 
 [params]
 

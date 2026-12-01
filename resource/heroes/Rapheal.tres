@@ -6,6 +6,7 @@
 [ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="3_qmvpo"]
 [ext_resource type="Texture2D" uid="uid://uphx5tp7ajer" path="res://assets/sprites/characters/heroes/RaphealSpriteSheet.png" id="3_wnsuw"]
 [ext_resource type="Resource" uid="uid://dv04bkn20doqe" path="res://resource/skills/moonslice.tres" id="4_tlaph"]
+[ext_resource type="Texture2D" uid="uid://bc8ev6od4ndjf" path="res://assets/sprites/characters/heroes/RaphealUI.png" id="7_c4us2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vajjd"]
 atlas = ExtResource("1_y6shx")
@@ -20,6 +21,7 @@ script = ExtResource("1_nmexe")
 name = "Rapheal"
 sprite = SubResource("AtlasTexture_w5xum")
 mugshot = SubResource("AtlasTexture_vajjd")
+ui_img = ExtResource("7_c4us2")
 basehp = 20.0
 basemp = 5.0
 attributes = {

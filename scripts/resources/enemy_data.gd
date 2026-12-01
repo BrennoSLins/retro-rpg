@@ -21,6 +21,7 @@ class_name EnemyData
 
 @export_category("Loot Drop")
 @export var loot : Array[ItemData]
+var experience : int = 10 * level
 
 @export_group("Valores de gold")
 @export var mingold : int = 0

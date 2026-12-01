@@ -5,6 +5,8 @@ class_name ItemData
 @export_multiline var description : String = "ItemDescription"
 @export var sprite : Texture2D
 @export var itemtype: GameEnums.ItemType
+
+@export_group("Combat Values")
 @export var stats : GameEnums.CharacterStats
 @export var value : int
 @export var targettype : GameEnums.TargetType

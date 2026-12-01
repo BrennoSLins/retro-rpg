@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cbaiolr3o2mr"]
+
+[ext_resource type="Script" uid="uid://svei1ioii5yn" path="res://scripts/resources/item_data.gd" id="1_2ak34"]
+[ext_resource type="Texture2D" uid="uid://c6li4st67cla4" path="res://assets/icons/bokkofruit.png" id="2_hwwfk"]
+
+[resource]
+script = ExtResource("1_2ak34")
+name = "Fruta Bokko"
+description = "Uma fruta que estimula mana blah blah blah"
+sprite = ExtResource("2_hwwfk")
+itemtype = 1
+stats = 1
+value = 10
+targettype = 4
+metadata/_custom_type_script = "uid://svei1ioii5yn"

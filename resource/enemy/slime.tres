@@ -16,5 +16,13 @@ name = "Slime"
 sprite = SubResource("AtlasTexture_60byn")
 basehp = 10.0
 basemp = 15.0
+attributes = {
+0: 2,
+1: 1,
+2: 1,
+3: 1,
+4: 1,
+5: 1
+}
 skills = Array[ExtResource("2_mfd5x")]([ExtResource("3_sd0ex")])
 metadata/_custom_type_script = "uid://cduqbfw6wbge7"

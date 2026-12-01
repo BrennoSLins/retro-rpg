@@ -6,7 +6,7 @@ extends Control
 @onready var skill_cost: Label = $HBoxContainer/SkillCost
 @onready var skill_data
 
-
+var can_use : bool = true
 @onready var button: Button = $Button
 
 
@@ -15,9 +15,13 @@ extends Control
 signal on_selected(skill_instance)
 
 func _on_button_pressed() -> void:
-	on_selected.emit(skill_data)
+	if can_use:
+		on_selected.emit(skill_data)
 
 func set_data(data):
+	if not can_use:
+		button.disabled = !can_use
+	
 	if data is SkillData:
 		skill_image.texture = data.sprite
 		skill_description.text = data.description
@@ -30,5 +34,8 @@ func set_data(data):
 		skill_description.text = data.description
 		var attribute_name = GameEnums.CharacterStats.keys()[data.stats]
 		skill_name.text = data.name
-		skill_cost.text = "EFFECT: " + attribute_name + " " + str(data.value)
+		if data.itemtype == 2:
+			skill_cost.text = "Key Item"
+		else:
+			skill_cost.text = "EFFECT: " + attribute_name + " " + str(data.value)
 		skill_data = data

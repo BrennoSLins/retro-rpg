@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://b05xiiwte62rp" path="res://scenes/maps/test_field.tscn" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://xj4kcm8m00ey" path="res://scenes/UI/dialog_box.tscn" id="5_eow3j"]
 [ext_resource type="PackedScene" uid="uid://cdjm4o5hwhokx" path="res://scenes/camp/attribute_upgrade_screen.tscn" id="6_eow3j"]
+[ext_resource type="PackedScene" uid="uid://we0ovcngbs2l" path="res://scenes/UI/pause menu/pause_menu.tscn" id="7_j5wjh"]
 
 [node name="Game" type="Node" unique_id=1269291675]
 script = ExtResource("1_ryrav")
@@ -17,6 +18,7 @@ battle_scene = ExtResource("2_7jktm")
 selector_scene = ExtResource("3_mfdv2")
 dialog_scene = ExtResource("5_eow3j")
 attribute_upgrade_scene = ExtResource("6_eow3j")
+pause_scene = ExtResource("7_j5wjh")
 
 [node name="World" type="Node" parent="." unique_id=510965228]
 unique_name_in_owner = true

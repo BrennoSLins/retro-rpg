@@ -132,28 +132,37 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Button" type="Button" parent="Choices" unique_id=1783450846]
 visible = false
-custom_minimum_size = Vector2(440, 75)
+custom_minimum_size = Vector2(440, 50)
 layout_mode = 2
 theme = SubResource("Theme_bhunq")
 text = "CHOICE 1"
 autowrap_mode = 2
 
-[node name="Button2" type="Button" parent="Choices" unique_id=989107647]
+[node name="Button2" type="Button" parent="Choices" unique_id=1183447859]
 visible = false
-custom_minimum_size = Vector2(440, 75)
+custom_minimum_size = Vector2(440, 50)
 layout_mode = 2
 theme = SubResource("Theme_bhunq")
 text = "CHOICE 1"
 autowrap_mode = 2
 
-[node name="Button3" type="Button" parent="Choices" unique_id=905290480]
+[node name="Button3" type="Button" parent="Choices" unique_id=2023503589]
 visible = false
-custom_minimum_size = Vector2(440, 75)
+custom_minimum_size = Vector2(440, 50)
+layout_mode = 2
+theme = SubResource("Theme_bhunq")
+text = "CHOICE 1"
+autowrap_mode = 2
+
+[node name="Button4" type="Button" parent="Choices" unique_id=1107423159]
+visible = false
+custom_minimum_size = Vector2(440, 50)
 layout_mode = 2
 theme = SubResource("Theme_bhunq")
 text = "CHOICE 1"
 autowrap_mode = 2
 
 [connection signal="pressed" from="Choices/Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Choices/Button2" to="." method="_on_button_2_pressed"]
-[connection signal="pressed" from="Choices/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Choices/Button2" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Choices/Button3" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Choices/Button4" to="." method="_on_button_4_pressed"]

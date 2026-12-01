@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://cnjawhcgtdoni"]
+
+[ext_resource type="Script" uid="uid://cufho3dq3sg5o" path="res://scripts/UI/Pause/member_card.gd" id="1_hspf1"]
+[ext_resource type="Texture2D" uid="uid://bc8ev6od4ndjf" path="res://assets/sprites/characters/heroes/RaphealUI.png" id="1_x5mt0"]
+[ext_resource type="FontFile" uid="uid://cq3r4m8de71di" path="res://fonts/PixelOperator8-Bold.ttf" id="2_hspf1"]
+[ext_resource type="Texture2D" uid="uid://dijgj2qtnc261" path="res://assets/UI/UI Pixel.png" id="3_6ykhn"]
+[ext_resource type="FontFile" uid="uid://bvj13byb8di4a" path="res://fonts/PixelOperator8.ttf" id="4_74o44"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhunq"]
+atlas = ExtResource("1_x5mt0")
+
+[sub_resource type="LabelSettings" id="LabelSettings_bhunq"]
+font = ExtResource("2_hspf1")
+font_size = 31
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_riqys"]
+atlas = ExtResource("3_6ykhn")
+region = Rect2(96, 48, 16, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_riqys"]
+font = ExtResource("4_74o44")
+font_size = 18
+shadow_color = Color(0, 0, 0, 0.7058824)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8vhh"]
+atlas = ExtResource("3_6ykhn")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mrdby"]
+atlas = ExtResource("3_6ykhn")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0s4kh"]
+atlas = ExtResource("3_6ykhn")
+region = Rect2(64, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2jva"]
+atlas = ExtResource("3_6ykhn")
+region = Rect2(64, 48, 16, 16)
+
+[node name="MemberCard" type="Control" unique_id=1994556462]
+custom_minimum_size = Vector2(400, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 3
+anchor_left = 0.39583334
+anchor_right = 0.6041667
+anchor_bottom = 1.0
+offset_left = -760.0
+offset_right = 760.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hspf1")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=164548665]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+mouse_filter = 2
+texture = SubResource("AtlasTexture_bhunq")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel" type="Panel" parent="." unique_id=677178542]
+custom_minimum_size = Vector2(400, 328)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.69600004
+anchor_right = 0.92200005
+anchor_bottom = 1.0
+offset_top = 0.3199463
+offset_right = 31.199982
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1705859078]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.69600004
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 0.3199463
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+
+[node name="Name" type="Label" parent="VBoxContainer" unique_id=1068790830]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Rapheal"
+label_settings = SubResource("LabelSettings_bhunq")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Level" type="Label" parent="VBoxContainer" unique_id=263542968]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Lv"
+label_settings = SubResource("LabelSettings_bhunq")
+vertical_alignment = 1
+
+[node name="ProgressBar" type="TextureProgressBar" parent="VBoxContainer/Level" unique_id=842629140]
+layout_mode = 0
+anchor_left = 0.1875
+anchor_top = 0.24
+anchor_right = 0.9725
+anchor_bottom = 0.8
+mouse_filter = 2
+value = 50.0
+nine_patch_stretch = true
+stretch_margin_left = 8
+stretch_margin_top = 8
+stretch_margin_right = 8
+stretch_margin_bottom = 8
+texture_under = SubResource("AtlasTexture_riqys")
+texture_progress = SubResource("AtlasTexture_riqys")
+tint_under = Color(0.12955844, 0.12955847, 0.12955844, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Values" type="Label" parent="VBoxContainer/Level" unique_id=1275807796]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.32375
+anchor_top = -0.04
+anchor_right = 0.80125
+anchor_bottom = 0.5
+offset_left = 13.5
+offset_right = -13.500015
+grow_horizontal = 2
+grow_vertical = 2
+text = "99"
+label_settings = SubResource("LabelSettings_riqys")
+horizontal_alignment = 2
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HP" type="Label" parent="VBoxContainer" unique_id=2011912665]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "HP"
+label_settings = SubResource("LabelSettings_bhunq")
+vertical_alignment = 1
+
+[node name="ProgressBar" type="TextureProgressBar" parent="VBoxContainer/HP" unique_id=163112593]
+layout_mode = 0
+anchor_left = 0.1875
+anchor_top = 0.24
+anchor_right = 0.9725
+anchor_bottom = 0.8
+mouse_filter = 2
+value = 50.0
+nine_patch_stretch = true
+stretch_margin_left = 8
+stretch_margin_top = 8
+stretch_margin_right = 8
+stretch_margin_bottom = 8
+texture_under = SubResource("AtlasTexture_c8vhh")
+texture_progress = SubResource("AtlasTexture_mrdby")
+tint_under = Color(0.12955844, 0.12955847, 0.12955844, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Values" type="Label" parent="VBoxContainer/HP" unique_id=751608367]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.32375
+anchor_top = 0.04
+anchor_right = 0.80125
+anchor_bottom = 0.5
+offset_left = 13.5
+offset_right = -13.500015
+grow_horizontal = 2
+grow_vertical = 2
+text = "6825 / 1350"
+label_settings = SubResource("LabelSettings_riqys")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="MP" type="Label" parent="VBoxContainer" unique_id=647159914]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "MP"
+label_settings = SubResource("LabelSettings_bhunq")
+vertical_alignment = 1
+
+[node name="ProgressBar" type="TextureProgressBar" parent="VBoxContainer/MP" unique_id=640840241]
+layout_mode = 0
+anchor_left = 0.1875
+anchor_top = 0.24
+anchor_right = 0.9725
+anchor_bottom = 0.8
+mouse_filter = 2
+value = 50.0
+nine_patch_stretch = true
+stretch_margin_left = 8
+stretch_margin_top = 8
+stretch_margin_right = 8
+stretch_margin_bottom = 8
+texture_under = SubResource("AtlasTexture_0s4kh")
+texture_progress = SubResource("AtlasTexture_v2jva")
+tint_under = Color(0.12955844, 0.12955847, 0.12955844, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Values" type="Label" parent="VBoxContainer/MP" unique_id=242539465]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.32375
+anchor_top = 0.04
+anchor_right = 0.80125
+anchor_bottom = 0.5
+offset_left = 13.5
+offset_right = -13.500015
+grow_horizontal = 2
+grow_vertical = 2
+text = "6825 / 1350"
+label_settings = SubResource("LabelSettings_riqys")
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="BuffPlaceholder" type="Label" parent="VBoxContainer" unique_id=387718616]
+visible = false
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "[PLACEHOLDER]"
+label_settings = SubResource("LabelSettings_bhunq")
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1379151388]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

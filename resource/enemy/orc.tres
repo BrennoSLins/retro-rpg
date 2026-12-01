@@ -1,8 +1,10 @@
 [gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dcpqe755iqqq6"]
 
+[ext_resource type="Script" uid="uid://svei1ioii5yn" path="res://scripts/resources/item_data.gd" id="1_lqpuh"]
 [ext_resource type="Script" uid="uid://cduqbfw6wbge7" path="res://scripts/resources/enemy_data.gd" id="1_wjcqv"]
 [ext_resource type="Texture2D" uid="uid://b8ntv5xgqj86v" path="res://assets/sprites/tilemaps/tilemap_packed Dungeon.png" id="2_ksrc1"]
 [ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_okki7"]
+[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="4_lgm47"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ksrc1"]
 atlas = ExtResource("2_ksrc1")
@@ -12,4 +14,15 @@ region = Rect2(16, 144, 16, 16)
 script = ExtResource("1_wjcqv")
 name = "Orc"
 sprite = SubResource("AtlasTexture_ksrc1")
+basehp = 50.0
+basemp = 10.0
+attributes = {
+0: 5,
+1: 3,
+2: 1,
+3: 1,
+4: 1,
+5: 1
+}
+skills = Array[ExtResource("2_okki7")]([ExtResource("4_lgm47")])
 metadata/_custom_type_script = "uid://cduqbfw6wbge7"

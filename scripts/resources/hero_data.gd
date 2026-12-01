@@ -5,6 +5,7 @@ class_name HeroData
 @export var name : String = "Hero"
 @export var sprite : Texture2D
 @export var mugshot : Texture2D
+@export var ui_img : Texture2D
 
 @export_category("Atributos")
 @export var basehp : float = 0

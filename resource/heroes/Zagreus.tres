@@ -2,9 +2,10 @@
 
 [ext_resource type="Script" uid="uid://b17wrxdg7mjbl" path="res://scripts/resources/hero_data.gd" id="1_82p0q"]
 [ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_02exn"]
-[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="3_kdeqf"]
+[ext_resource type="Resource" uid="uid://dwbt8k8kyyo07" path="res://resource/skills/magicattack.tres" id="3_kdeqf"]
 [ext_resource type="Texture2D" uid="uid://bk8chk2ax5yvk" path="res://assets/sprites/characters/heroes/ZagreusSpriteSheet.png" id="3_oltdg"]
 [ext_resource type="Resource" uid="uid://bdmsj75eb3kmt" path="res://resource/skills/fireball.tres" id="4_3k0pg"]
+[ext_resource type="Texture2D" uid="uid://b8lgqlyqqj5ow" path="res://assets/sprites/characters/heroes/ZagreusUI.png" id="6_kdeqf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xtr54"]
 atlas = ExtResource("3_oltdg")
@@ -14,10 +15,11 @@ region = Rect2(1376, 304, 128, 160)
 script = ExtResource("1_82p0q")
 name = "Zagreus"
 sprite = SubResource("AtlasTexture_xtr54")
+ui_img = ExtResource("6_kdeqf")
 basehp = 15.0
 basemp = 10.0
 attributes = {
-0: 1,
+0: 2,
 1: 1,
 2: 5,
 3: 1,

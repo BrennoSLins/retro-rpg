@@ -39,7 +39,7 @@ func _on_confirm_button_pressed() -> void:
 	# Deletes selector
 	self.queue_free()
 	
-	SignalBus.player_visibility.emit(true)
+	Player.visible = true
 	SignalBus.update_world.emit(selected_route)
 	
 	get_tree().paused = false

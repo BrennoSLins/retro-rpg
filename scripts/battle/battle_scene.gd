@@ -191,7 +191,7 @@ func _on_hero_selected(hero_unit):
 		
 	# Who is healing
 	var healer = active_hero_units[current_hero_index]
-	var healerskill = active_hero_units[current_hero_index].selectedskill
+	var healerskill = active_hero_units[current_hero_index].selected_action
 	
 	# Consume mana
 	healer.change_mana(-healerskill.mp_cost)
@@ -300,16 +300,17 @@ func _on_item_button_pressed() -> void:
 	
 	# Instantiates skills in info container
 	for item in Player.inventory:
-		var iteminfo = skill_info_scene.instantiate()
+		if item.itemtype == 1:
+			var iteminfo = skill_info_scene.instantiate()
 		
-		# Add to screen
-		action_info_container.add_child(iteminfo)
+			# Add to screen
+			action_info_container.add_child(iteminfo)
 		
-		# Setup data
-		iteminfo.set_data(item)
+			# Setup data
+			iteminfo.set_data(item)
 		
-		# Connect click signal
-		iteminfo.on_selected.connect(_on_item_selected)
+			# Connect click signal
+			iteminfo.on_selected.connect(_on_item_selected)
 		
 	
 	#Lock buttons

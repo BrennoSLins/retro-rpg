@@ -29,6 +29,7 @@ bg_color = Color(0.6, 0.6, 0.6, 0.62352943)
 [node name="SkillsInfo" type="Control" unique_id=1910019125]
 y_sort_enabled = true
 custom_minimum_size = Vector2(0, 48)
+custom_maximum_size = Vector2(-1, 48)
 layout_mode = 3
 anchor_right = 0.36200002
 anchor_bottom = 0.044000003

@@ -12,6 +12,7 @@ extends Control
 @onready var button: Button = $Choices/Button
 @onready var button2: Button = $Choices/Button2
 @onready var button3: Button = $Choices/Button3
+@onready var button4: Button = $Choices/Button4
 
 # Index variable
 @onready var cur_dialog_index = 0
@@ -21,7 +22,7 @@ var is_ready = false
 func _ready() -> void:
 	get_tree().paused = true
 	update_dialog()
-	await get_tree().create_timer(0.5).timeout
+	await get_tree().create_timer(0.1).timeout
 	is_ready = true
 	
 
@@ -59,6 +60,7 @@ func update_dialog():
 	button.visible = current_dialog.is_choice
 	button2.visible = current_dialog.is_choice
 	button3.visible = current_dialog.is_choice
+	button4.visible = current_dialog.is_choice
 	
 	if current_dialog.is_choice:
 		button.text = current_dialog.choices[0]
@@ -78,5 +80,11 @@ func _on_button_2_pressed() -> void:
 
 func _on_button_3_pressed() -> void:
 	dialog_list = dialog_list[cur_dialog_index].response3
+	cur_dialog_index = -1
+	advance_dialog()
+
+
+func _on_button_4_pressed() -> void:
+	dialog_list = dialog_list[cur_dialog_index].response4
 	cur_dialog_index = -1
 	advance_dialog()

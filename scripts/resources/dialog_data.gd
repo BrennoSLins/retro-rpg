@@ -12,3 +12,4 @@ class_name DialogData
 @export var response1 : Array[DialogData] = []
 @export var response2 : Array[DialogData] = []
 @export var response3 : Array[DialogData] = []
+@export var response4 : Array[DialogData] = []

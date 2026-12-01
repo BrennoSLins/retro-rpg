@@ -11,13 +11,12 @@
 [ext_resource type="Texture2D" uid="uid://83pygf6yje6n" path="res://assets/sprites/tilemaps/sunnysideworld.png" id="7_h8074"]
 [ext_resource type="Script" uid="uid://rdh2vtkicqg2" path="res://scripts/dialog/dialog_caller.gd" id="7_o8nit"]
 [ext_resource type="Script" uid="uid://dclbuktapev3b" path="res://scripts/resources/dialog_data.gd" id="8_ecpho"]
-[ext_resource type="PackedScene" uid="uid://dquk6h3baqgxf" path="res://scenes/maps/sticky_outside.tscn" id="8_r0481"]
 [ext_resource type="Script" uid="uid://d0qawi4bn7mlx" path="res://scripts/loot_box.gd" id="11_ffxpy"]
 [ext_resource type="Script" uid="uid://svei1ioii5yn" path="res://scripts/resources/item_data.gd" id="12_gl7bj"]
-[ext_resource type="Resource" uid="uid://dwoulv3j2t3we" path="res://resource/items/health_potion.tres" id="13_r0481"]
+[ext_resource type="Resource" uid="uid://dwoulv3j2t3we" path="res://resource/items/combat items/health_potion.tres" id="13_r0481"]
 [ext_resource type="Texture2D" uid="uid://dityuxqade4nj" path="res://assets/sprites/tilemaps/tilemap_packed Desert.png" id="15_tvgm2"]
-[ext_resource type="Resource" uid="uid://co0kn8fgvsjud" path="res://resource/items/combat items/bomb.tres" id="16_0yfk6"]
-[ext_resource type="PackedScene" uid="uid://be6juc3wb05ly" path="res://scenes/maps/camp.tscn" id="17_0yfk6"]
+[ext_resource type="Resource" uid="uid://cbaiolr3o2mr" path="res://resource/items/combat items/bokko_fruit.tres" id="17_xqq1b"]
+[ext_resource type="Resource" uid="uid://qw5xy8htnr35" path="res://resource/items/key items/stcave_key.tres" id="18_rh245"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_12j5o"]
 atlas = ExtResource("4_jkqyg")
@@ -425,8 +424,7 @@ tile_set = SubResource("TileSet_61ot5")
 z_index = 1
 position = Vector2(42, 171)
 script = ExtResource("7_gl7bj")
-scene = ExtResource("8_r0481")
-spawn = Vector2(95, 210)
+type = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="Door" unique_id=573225276]
 texture = ExtResource("4_jkqyg")
@@ -476,7 +474,7 @@ shape = SubResource("RectangleShape2D_ftswq")
 z_index = 1
 position = Vector2(176, 80)
 script = ExtResource("11_ffxpy")
-loot_table = Array[ExtResource("12_gl7bj")]([ExtResource("16_0yfk6")])
+loot_table = Array[ExtResource("12_gl7bj")]([ExtResource("17_xqq1b")])
 
 [node name="Sprite2D" type="Sprite2D" parent="Chest2" unique_id=806781857]
 texture = SubResource("AtlasTexture_pohj0")
@@ -487,20 +485,35 @@ texture = SubResource("AtlasTexture_pohj0")
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_ftswq")
 
-[node name="ToCamp" type="StaticBody2D" parent="." unique_id=1973923647]
+[node name="Chest3" type="StaticBody2D" parent="." unique_id=836173919]
+z_index = 1
+position = Vector2(204, 80)
+script = ExtResource("11_ffxpy")
+loot_table = Array[ExtResource("12_gl7bj")]([ExtResource("18_rh245")])
+
+[node name="Sprite2D" type="Sprite2D" parent="Chest3" unique_id=633577056]
+texture = SubResource("AtlasTexture_pohj0")
+
+[node name="Interactable" parent="Chest3" unique_id=751690525 instance=ExtResource("5_4785g")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chest3" unique_id=719460494]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_ftswq")
+
+[node name="ToSelect" type="StaticBody2D" parent="." unique_id=1973923647]
 position = Vector2(89, 39)
 script = ExtResource("7_gl7bj")
-scene = ExtResource("17_0yfk6")
+scene_path = "uid://be6juc3wb05ly"
 spawn = Vector2(7, 90)
 
-[node name="Sprite2D" type="Sprite2D" parent="ToCamp" unique_id=1689656765]
+[node name="Sprite2D" type="Sprite2D" parent="ToSelect" unique_id=1689656765]
 texture = SubResource("AtlasTexture_ftswq")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ToCamp" unique_id=1361749652]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ToSelect" unique_id=1361749652]
 position = Vector2(1, 0)
 shape = SubResource("RectangleShape2D_1n7pi")
 
-[node name="Interactable" parent="ToCamp" unique_id=1436468555 instance=ExtResource("5_4785g")]
+[node name="Interactable" parent="ToSelect" unique_id=1436468555 instance=ExtResource("5_4785g")]
 position = Vector2(1, 0)
 
 [connection signal="body_entered" from="Door" to="Door" method="_on_body_entered"]

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b17wrxdg7mjbl" path="res://scripts/resources/hero_data.gd" id="1_7dfwk"]
 [ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_xlifn"]
-[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="3_llhua"]
+[ext_resource type="Resource" uid="uid://dwbt8k8kyyo07" path="res://resource/skills/magicattack.tres" id="3_xlifn"]
 [ext_resource type="Texture2D" uid="uid://ch6540gfuu7tb" path="res://assets/sprites/characters/heroes/LinkySpriteSheet.png" id="4_7dfwk"]
 [ext_resource type="Resource" uid="uid://bvth6x20an7mi" path="res://resource/skills/heal.tres" id="4_xlifn"]
 
@@ -17,12 +17,12 @@ sprite = SubResource("AtlasTexture_ahtgr")
 basehp = 10.0
 basemp = 20.0
 attributes = {
-0: 1,
+0: 2,
 1: 1,
-2: 3,
+2: 5,
 3: 1,
 4: 1,
 5: 1
 }
-skills = Array[ExtResource("2_xlifn")]([ExtResource("3_llhua"), ExtResource("4_xlifn")])
+skills = Array[ExtResource("2_xlifn")]([ExtResource("3_xlifn"), ExtResource("4_xlifn")])
 metadata/_custom_type_script = "uid://b17wrxdg7mjbl"
