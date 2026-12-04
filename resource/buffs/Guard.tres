@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuffData" format=3 uid="uid://icj3ftloeiqc"]
+
+[ext_resource type="Script" uid="uid://n6ywhd6lfcdo" path="res://scripts/resources/buff_data.gd" id="1_dhx1u"]
+[ext_resource type="Texture2D" uid="uid://durgvnyaemgi5" path="res://assets/icons/skills.png" id="2_hfoar"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slvi5"]
+atlas = ExtResource("2_hfoar")
+region = Rect2(32, 320, 16, 16)
+
+[resource]
+script = ExtResource("1_dhx1u")
+name = "Guard"
+sprite = SubResource("AtlasTexture_slvi5")
+attributes = Array[int]([1])
+value = 3
+turns = 1
+metadata/_custom_type_script = "uid://n6ywhd6lfcdo"

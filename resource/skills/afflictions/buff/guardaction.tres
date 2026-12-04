@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://7osyyivylb0d"]
+
+[ext_resource type="Script" uid="uid://n6ywhd6lfcdo" path="res://scripts/resources/buff_data.gd" id="1_wjbif"]
+[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_bwmgf"]
+[ext_resource type="Resource" uid="uid://icj3ftloeiqc" path="res://resource/buffs/Guard.tres" id="2_jmpan"]
+
+[resource]
+script = ExtResource("2_bwmgf")
+name = "Guard"
+description = "Skill for the guard function."
+multiplier = 0.0
+behavior = 2
+buffs = Array[ExtResource("1_wjbif")]([ExtResource("2_jmpan")])
+metadata/_custom_type_script = "uid://bfl54pt607ekb"

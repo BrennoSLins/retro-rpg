@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cduqbfw6wbge7" path="res://scripts/resources/enemy_data.gd" id="1_wjcqv"]
 [ext_resource type="Texture2D" uid="uid://b8ntv5xgqj86v" path="res://assets/sprites/tilemaps/tilemap_packed Dungeon.png" id="2_ksrc1"]
 [ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_okki7"]
-[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="4_lgm47"]
+[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/attacks/physical/normalattack.tres" id="4_lgm47"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ksrc1"]
 atlas = ExtResource("2_ksrc1")

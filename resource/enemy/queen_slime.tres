@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dy52fcs6vaeh4"]
+
+[ext_resource type="Script" uid="uid://svei1ioii5yn" path="res://scripts/resources/item_data.gd" id="1_vx5im"]
+[ext_resource type="Script" uid="uid://cduqbfw6wbge7" path="res://scripts/resources/enemy_data.gd" id="2_lehmd"]
+[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="3_3nqs1"]
+[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/attacks/physical/normalattack.tres" id="4_7tn0g"]
+[ext_resource type="Texture2D" uid="uid://dup5dbh8g1qta" path="res://assets/sprites/enemies/queenslimesprite.png" id="4_lehmd"]
+[ext_resource type="Resource" uid="uid://dmb01rj5glg53" path="res://resource/skills/attacks/magic/bufu.tres" id="5_bpd3f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7tn0g"]
+atlas = ExtResource("4_lehmd")
+region = Rect2(16, 0, 336, 352)
+
+[resource]
+script = ExtResource("2_lehmd")
+name = "Queen Slime"
+sprite = SubResource("AtlasTexture_7tn0g")
+is_boss = true
+basehp = 100.0
+basemp = 30.0
+attributes = {
+0: 6,
+1: 2,
+2: 8,
+3: 0,
+4: 0,
+5: 0
+}
+skills = Array[ExtResource("3_3nqs1")]([ExtResource("4_7tn0g"), ExtResource("5_bpd3f")])
+resist = Array[int]([2])
+weakness = Array[int]([1, 3])
+metadata/_custom_type_script = "uid://cduqbfw6wbge7"

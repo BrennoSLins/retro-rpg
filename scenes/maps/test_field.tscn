@@ -16,7 +16,9 @@
 [ext_resource type="Resource" uid="uid://dwoulv3j2t3we" path="res://resource/items/combat items/health_potion.tres" id="13_r0481"]
 [ext_resource type="Texture2D" uid="uid://dityuxqade4nj" path="res://assets/sprites/tilemaps/tilemap_packed Desert.png" id="15_tvgm2"]
 [ext_resource type="Resource" uid="uid://cbaiolr3o2mr" path="res://resource/items/combat items/bokko_fruit.tres" id="17_xqq1b"]
+[ext_resource type="Resource" uid="uid://dy52fcs6vaeh4" path="res://resource/enemy/queen_slime.tres" id="18_pn1an"]
 [ext_resource type="Resource" uid="uid://qw5xy8htnr35" path="res://resource/items/key items/stcave_key.tres" id="18_rh245"]
+[ext_resource type="Texture2D" uid="uid://dup5dbh8g1qta" path="res://assets/sprites/enemies/queenslimesprite.png" id="19_uh6b1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_12j5o"]
 atlas = ExtResource("4_jkqyg")
@@ -515,5 +517,23 @@ shape = SubResource("RectangleShape2D_1n7pi")
 
 [node name="Interactable" parent="ToSelect" unique_id=1436468555 instance=ExtResource("5_4785g")]
 position = Vector2(1, 0)
+
+[node name="QueenSlime" type="StaticBody2D" parent="." unique_id=17948872]
+z_index = 1
+position = Vector2(-132, -54)
+script = ExtResource("1_fa7oh")
+enemy_data = Array[ExtResource("2_wpf65")]([ExtResource("18_pn1an")])
+is_special = true
+combat_bgm = "BattleBloodshed"
+
+[node name="Interactable" parent="QueenSlime" unique_id=505959629 instance=ExtResource("5_4785g")]
+scale = Vector2(5, 5)
+interact_name = "combat"
+
+[node name="Sprite2D" type="Sprite2D" parent="QueenSlime" unique_id=223335178]
+position = Vector2(0.9999995, -4.7683716e-07)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("19_uh6b1")
+flip_h = true
 
 [connection signal="body_entered" from="Door" to="Door" method="_on_body_entered"]

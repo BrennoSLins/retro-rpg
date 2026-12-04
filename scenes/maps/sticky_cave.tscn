@@ -6,6 +6,12 @@
 [ext_resource type="Texture2D" uid="uid://dityuxqade4nj" path="res://assets/sprites/tilemaps/tilemap_packed Desert.png" id="3_gwn60"]
 [ext_resource type="Script" uid="uid://dyrjardjn0dcl" path="res://scripts/scenario/scene_move.gd" id="5_d15l8"]
 [ext_resource type="PackedScene" uid="uid://dmjs6xac8hsnq" path="res://scenes/interactables/interactable.tscn" id="6_log2l"]
+[ext_resource type="Script" uid="uid://dmyg6q1wjue34" path="res://scripts/battle/battle_start.gd" id="7_cxwx6"]
+[ext_resource type="Script" uid="uid://cduqbfw6wbge7" path="res://scripts/resources/enemy_data.gd" id="8_34g2l"]
+[ext_resource type="Resource" uid="uid://dqakmnav63cur" path="res://resource/enemy/slime.tres" id="9_1l4vi"]
+[ext_resource type="Texture2D" uid="uid://15jetgskp0pg" path="res://assets/sprites/enemies/slimepixelart.png" id="10_qsxt2"]
+[ext_resource type="Resource" uid="uid://dy52fcs6vaeh4" path="res://resource/enemy/queen_slime.tres" id="11_qt8dl"]
+[ext_resource type="Texture2D" uid="uid://dup5dbh8g1qta" path="res://assets/sprites/enemies/queenslimesprite.png" id="12_34g2l"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fhat3"]
 texture = ExtResource("1_04fih")
@@ -149,10 +155,15 @@ sources/0 = SubResource("TileSetAtlasSource_fhat3")
 texture = ExtResource("1_04fih")
 0:0/0 = 0
 1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(2.0683765, 0.8992939, 8, 0.8992939, 8, 8, 2.0683746, 8)
 2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 0.8992939, 8, 0.8992939, 8, 8, -8, 8)
 3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-2.0683765, 0.8992939, -8, 0.8992939, -8, 8, -2.0683746, 8)
 4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 6:0/0 = 0
 7:0/0 = 0
 8:0/0 = 0
@@ -161,10 +172,15 @@ texture = ExtResource("1_04fih")
 11:0/0 = 0
 0:1/0 = 0
 1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(2.0683746, -8, 8, -8, 8, 8, 2.0683746, 8)
 2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-2.0683746, -8, -8, -8, -8, 8, -2.0683746, 8)
 4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 6:1/0 = 0
 7:1/0 = 0
 8:1/0 = 0
@@ -173,9 +189,13 @@ texture = ExtResource("1_04fih")
 11:1/0 = 0
 0:2/0 = 0
 1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 0.71943474, 2.0683765, 0.8992939, 1.7086582, -8, 8, -8)
 2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 0.71943474, 8, 0.5395775, 8, -8, -8, -8)
 3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 0.71943474, -2.0683765, 0.8992939, -1.7086582, -8, -8, -8)
 4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:2/0 = 0
 6:2/0 = 0
 7:2/0 = 0
@@ -188,6 +208,7 @@ texture = ExtResource("1_04fih")
 2:3/0 = 0
 3:3/0 = 0
 4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:3/0 = 0
 6:3/0 = 0
 7:3/0 = 0
@@ -205,8 +226,11 @@ texture = ExtResource("1_04fih")
 7:4/0 = 0
 8:4/0 = 0
 9:4/0 = 0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 10:4/0 = 0
+10:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 11:4/0 = 0
+11:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 0:5/0 = 0
 1:5/0 = 0
 2:5/0 = 0
@@ -281,6 +305,7 @@ texture = ExtResource("1_04fih")
 11:10/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_riqys"]
+physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_bes31")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d15l8"]
@@ -2445,7 +2470,7 @@ sources/2 = SubResource("TileSetAtlasSource_2gvlp")
 [node name="StickyCave" type="Node2D" unique_id=1773719250]
 y_sort_enabled = true
 script = ExtResource("1_fhat3")
-overworld_audio = "Naraku"
+overworld_audio = "DaatYoyogi"
 combat_audio = "BattleDeadlock"
 road = "res://assets/backgrounds/combatbg/stickycave/stickycaveroad.png"
 back_ground = "res://assets/backgrounds/combatbg/stickycave/stickycavebg.png"
@@ -2460,7 +2485,7 @@ tile_map_data = PackedByteArray("AAAGAAwAAAAEAAMAAAAHAAwAAAAEAAMAAAAIAAwAAAAEAAM
 tile_set = SubResource("TileSet_riqys")
 
 [node name="Objects" type="TileMapLayer" parent="." unique_id=738528111]
-tile_map_data = PackedByteArray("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")
+tile_map_data = PackedByteArray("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")
 tile_set = SubResource("TileSet_sn0t7")
 
 [node name="DungeonEntrance" type="StaticBody2D" parent="." unique_id=267779644]
@@ -2473,3 +2498,61 @@ type = 2
 [node name="Interactable" parent="DungeonEntrance" unique_id=361406106 instance=ExtResource("6_log2l")]
 
 [node name="Enemies" type="Node2D" parent="." unique_id=1640759019]
+
+[node name="Slime" type="StaticBody2D" parent="Enemies" unique_id=1206576537]
+position = Vector2(-78, 125)
+script = ExtResource("7_cxwx6")
+enemy_data = Array[ExtResource("8_34g2l")]([ExtResource("9_1l4vi"), ExtResource("9_1l4vi"), ExtResource("9_1l4vi")])
+
+[node name="Interactable" parent="Enemies/Slime" unique_id=1860758690 instance=ExtResource("6_log2l")]
+scale = Vector2(2, 2)
+interact_name = "combat"
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemies/Slime" unique_id=1203178661]
+position = Vector2(0.9999995, -4.7683716e-07)
+scale = Vector2(0.082499996, 0.082499996)
+texture = ExtResource("10_qsxt2")
+
+[node name="Slime2" type="StaticBody2D" parent="Enemies" unique_id=742133581]
+position = Vector2(42, -59)
+script = ExtResource("7_cxwx6")
+enemy_data = Array[ExtResource("8_34g2l")]([ExtResource("9_1l4vi"), ExtResource("9_1l4vi"), ExtResource("9_1l4vi")])
+
+[node name="Interactable" parent="Enemies/Slime2" unique_id=273911169 instance=ExtResource("6_log2l")]
+scale = Vector2(2, 2)
+interact_name = "combat"
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemies/Slime2" unique_id=1441427189]
+position = Vector2(0.9999995, -4.7683716e-07)
+scale = Vector2(0.082499996, 0.082499996)
+texture = ExtResource("10_qsxt2")
+
+[node name="Slime3" type="StaticBody2D" parent="Enemies" unique_id=3309974]
+position = Vector2(255, 18)
+script = ExtResource("7_cxwx6")
+enemy_data = Array[ExtResource("8_34g2l")]([ExtResource("9_1l4vi"), ExtResource("9_1l4vi"), ExtResource("9_1l4vi")])
+
+[node name="Interactable" parent="Enemies/Slime3" unique_id=215620621 instance=ExtResource("6_log2l")]
+scale = Vector2(2, 2)
+interact_name = "combat"
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemies/Slime3" unique_id=953448315]
+position = Vector2(0.9999995, -4.7683716e-07)
+scale = Vector2(0.082499996, 0.082499996)
+texture = ExtResource("10_qsxt2")
+
+[node name="QueenSlime" type="StaticBody2D" parent="Enemies" unique_id=1769604]
+position = Vector2(402, -54)
+script = ExtResource("7_cxwx6")
+enemy_data = Array[ExtResource("8_34g2l")]([ExtResource("11_qt8dl")])
+is_special = true
+combat_bgm = "BattleBloodshed"
+
+[node name="Interactable" parent="Enemies/QueenSlime" unique_id=1712869884 instance=ExtResource("6_log2l")]
+scale = Vector2(5, 5)
+interact_name = "combat"
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemies/QueenSlime" unique_id=881429309]
+position = Vector2(0.9999995, -4.7683716e-07)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("12_34g2l")

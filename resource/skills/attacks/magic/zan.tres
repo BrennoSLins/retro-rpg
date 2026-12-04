@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bjlolug7g5ufi"]
+
+[ext_resource type="Script" uid="uid://n6ywhd6lfcdo" path="res://scripts/resources/buff_data.gd" id="1_bweot"]
+[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_rtffr"]
+[ext_resource type="Texture2D" uid="uid://durgvnyaemgi5" path="res://assets/icons/skills.png" id="3_rtffr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_011sp"]
+atlas = ExtResource("3_rtffr")
+region = Rect2(176, 16, 16, 16)
+
+[resource]
+script = ExtResource("2_rtffr")
+name = "Zan"
+description = "vroom vroom"
+sprite = SubResource("AtlasTexture_011sp")
+multiplier = 1.5
+mp_cost = 3
+main_attribute = 2
+element = 4
+metadata/_custom_type_script = "uid://bfl54pt607ekb"

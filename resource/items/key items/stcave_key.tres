@@ -13,4 +13,5 @@ name = "Chave Gosmenta"
 description = "Uma chave encontrada dentro de um slime."
 sprite = SubResource("AtlasTexture_bxid0")
 itemtype = 2
+behavior = 3
 metadata/_custom_type_script = "uid://svei1ioii5yn"

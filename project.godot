@@ -23,7 +23,7 @@ buses/default_bus_layout="uid://dv0pt6l1yrssk"
 
 SignalBus="*uid://dv0kcxwhoqdxc"
 AudioManager="*uid://5xju7ljxrjob"
-GameEnums="*uid://bmcrr3lv3jis4"
+Genum="*uid://bmcrr3lv3jis4"
 Player="*uid://qb6liduuhgrs"
 
 [display]

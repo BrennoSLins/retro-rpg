@@ -2,18 +2,25 @@
 
 [ext_resource type="Script" uid="uid://b17wrxdg7mjbl" path="res://scripts/resources/hero_data.gd" id="1_7dfwk"]
 [ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_xlifn"]
-[ext_resource type="Resource" uid="uid://dwbt8k8kyyo07" path="res://resource/skills/magicattack.tres" id="3_xlifn"]
+[ext_resource type="Resource" uid="uid://dwbt8k8kyyo07" path="res://resource/skills/attacks/magic/magicattack.tres" id="3_d75st"]
 [ext_resource type="Texture2D" uid="uid://ch6540gfuu7tb" path="res://assets/sprites/characters/heroes/LinkySpriteSheet.png" id="4_7dfwk"]
-[ext_resource type="Resource" uid="uid://bvth6x20an7mi" path="res://resource/skills/heal.tres" id="4_xlifn"]
+[ext_resource type="Resource" uid="uid://bvth6x20an7mi" path="res://resource/skills/heal/dia.tres" id="4_8xdfn"]
+[ext_resource type="Resource" uid="uid://fy7jfnh5n46" path="res://resource/skills/afflictions/buff/rakukaja.tres" id="5_ptqmf"]
+[ext_resource type="Texture2D" uid="uid://qsnduhrf4gw4" path="res://assets/sprites/characters/heroes/LinkyUI.png" id="6_llhua"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ahtgr"]
 atlas = ExtResource("4_7dfwk")
 region = Rect2(736, 320, 128, 160)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_7tn0g"]
+atlas = ExtResource("6_llhua")
+region = Rect2(160, 16, 176, 336)
+
 [resource]
 script = ExtResource("1_7dfwk")
 name = "Linky"
 sprite = SubResource("AtlasTexture_ahtgr")
+ui_img = SubResource("AtlasTexture_7tn0g")
 basehp = 10.0
 basemp = 20.0
 attributes = {
@@ -24,5 +31,5 @@ attributes = {
 4: 1,
 5: 1
 }
-skills = Array[ExtResource("2_xlifn")]([ExtResource("3_xlifn"), ExtResource("4_xlifn")])
+skills = Array[ExtResource("2_xlifn")]([ExtResource("3_d75st"), ExtResource("4_8xdfn"), ExtResource("5_ptqmf")])
 metadata/_custom_type_script = "uid://b17wrxdg7mjbl"

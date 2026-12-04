@@ -43,7 +43,6 @@ func create_audio_players():
 	sfx_player.process_mode = Node.PROCESS_MODE_ALWAYS
 	add_child(sfx_player)
 
-
 func play_sfx(sound_name: String):
 	if sound_name == "stopaudio":
 		sfx_player.stop()

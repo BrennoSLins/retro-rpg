@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuffData" format=3 uid="uid://dp48pfqy4tl56"]
+
+[ext_resource type="Script" uid="uid://n6ywhd6lfcdo" path="res://scripts/resources/buff_data.gd" id="1_7153h"]
+[ext_resource type="Texture2D" uid="uid://durgvnyaemgi5" path="res://assets/icons/skills.png" id="2_pwjom"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwjom"]
+atlas = ExtResource("2_pwjom")
+region = Rect2(32, 336, 16, 16)
+
+[resource]
+script = ExtResource("1_7153h")
+name = "Def-3"
+sprite = SubResource("AtlasTexture_pwjom")
+attributes = Array[int]([1])
+value = -3
+turns = 3
+metadata/_custom_type_script = "uid://n6ywhd6lfcdo"

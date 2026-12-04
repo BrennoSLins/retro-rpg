@@ -32,7 +32,7 @@ func set_data(data):
 	elif data is ItemData:
 		skill_image.texture = data.sprite
 		skill_description.text = data.description
-		var attribute_name = GameEnums.CharacterStats.keys()[data.stats]
+		var attribute_name = Genum.CharacterStats.keys()[data.stats]
 		skill_name.text = data.name
 		if data.itemtype == 2:
 			skill_cost.text = "Key Item"

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wao8ltwmss7v"]
 
-[ext_resource type="Script" uid="uid://bu01udbo41oat" path="res://scripts/battle/battle_unit.gd" id="1_trae8"]
+[ext_resource type="Script" uid="uid://bu01udbo41oat" path="res://scripts/battle/BattleUnit.gd" id="1_trae8"]
 [ext_resource type="Texture2D" uid="uid://83pygf6yje6n" path="res://assets/sprites/tilemaps/sunnysideworld.png" id="2_njnh6"]
 [ext_resource type="FontFile" uid="uid://bvj13byb8di4a" path="res://fonts/PixelOperator8.ttf" id="2_p0cq7"]
 [ext_resource type="Texture2D" uid="uid://15jetgskp0pg" path="res://assets/sprites/enemies/slimepixelart.png" id="4_j6crx"]
@@ -35,7 +35,7 @@ region = Rect2(32, 64, 16, 16)
 
 [sub_resource type="LabelSettings" id="LabelSettings_bhunq"]
 font = ExtResource("6_xh5ij")
-font_size = 12
+font_size = 10
 font_color = Color(0.8862745, 0.4, 0.35686275, 1)
 outline_size = 2
 outline_color = Color(0, 0, 0, 1)
@@ -51,7 +51,7 @@ shadow_color = Color(0, 0, 0, 0.92941177)
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ftswq"]
 
 [node name="BattleUnit" type="Control" unique_id=1447908313]
-custom_minimum_size = Vector2(120, 120)
+custom_minimum_size = Vector2(180, 260)
 layout_mode = 3
 anchor_right = 0.094000004
 anchor_bottom = 0.24100001
@@ -61,6 +61,17 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 mouse_filter = 2
 script = ExtResource("1_trae8")
+
+[node name="AfflictContainer" type="HBoxContainer" parent="." unique_id=683125857]
+z_index = 1
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -29.0
+offset_right = 31.0
+grow_vertical = 0
+alignment = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1508467811]
 custom_minimum_size = Vector2(120, 120)
@@ -95,7 +106,9 @@ horizontal_alignment = 1
 [node name="UnitTexture" type="TextureRect" parent="VBoxContainer" unique_id=1473630151]
 texture_filter = 1
 custom_minimum_size = Vector2(120, 120)
+custom_maximum_size = Vector2(120, 120)
 layout_mode = 2
+size_flags_horizontal = 4
 mouse_filter = 2
 texture = SubResource("AtlasTexture_61ot5")
 expand_mode = 1
@@ -104,13 +117,14 @@ flip_h = true
 
 [node name="HealthBar" type="TextureProgressBar" parent="VBoxContainer/UnitTexture" unique_id=1365712679]
 visible = false
-custom_minimum_size = Vector2(26, 102)
+custom_minimum_size = Vector2(21, 96)
 custom_maximum_size = Vector2(26, 102)
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.85555553
-anchor_right = 0.9996667
-anchor_bottom = 0.82500005
+anchor_top = 0.05
+anchor_right = 0.9718889
+anchor_bottom = 0.825
 offset_top = -3.0
 offset_right = 0.05999756
 mouse_filter = 2
@@ -129,13 +143,14 @@ metadata/_edit_use_anchors_ = true
 
 [node name="HealthLabel" type="Label" parent="VBoxContainer/UnitTexture" unique_id=1269603612]
 visible = false
+z_index = 2
 texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.8055556
-anchor_top = -0.375
-anchor_right = 1.191888
-anchor_bottom = 0.23761126
+anchor_left = 0.74999994
+anchor_top = -0.24166678
+anchor_right = 1.1363324
+anchor_bottom = 0.37094447
 offset_right = 26.46016
 offset_bottom = -41.51335
 rotation = 0.49141705

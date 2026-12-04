@@ -34,11 +34,17 @@ signal scene_transition(scene_path: String, spawn: Vector2)
 @warning_ignore('unused_signal')
 signal call_pause_screen()
 
-# Player node
-var player : CharacterBody2D
+@warning_ignore('unused_signal')
+signal battle_result(switch: bool)
 
-func register_player(player_node: CharacterBody2D) -> void:
-	player = player_node
+@warning_ignore('unused_signal')
+signal advance_index(amount: int)
+
+@warning_ignore('unused_signal')
+signal update_lists(unit: BattleUnit, switch: bool)
+
+@warning_ignore('unused_signal')
+signal change_battlestate(state: Genum.BattleState)
 
 # Global funcs
 func get_scenario_by_id(id: String):

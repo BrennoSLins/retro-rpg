@@ -2,11 +2,35 @@
 
 [ext_resource type="Script" uid="uid://c0f4irnel2dhp" path="res://scripts/UI/Pause/pause_menu.gd" id="1_2giwy"]
 [ext_resource type="Theme" uid="uid://pgl81eybowfs" path="res://button_theme.tres" id="1_67lsw"]
+[ext_resource type="Script" uid="uid://b2ew14emfp6eg" path="res://scripts/UI/Pause/pause_items.gd" id="3_jf08m"]
+[ext_resource type="FontFile" uid="uid://cq3r4m8de71di" path="res://fonts/PixelOperator8-Bold.ttf" id="3_u2bdk"]
+[ext_resource type="Texture2D" uid="uid://dolxdl11vtamt" path="res://assets/sprites/tilemaps/tilemap_packed Town.png" id="4_dbw8q"]
 [ext_resource type="FontFile" uid="uid://bvj13byb8di4a" path="res://fonts/PixelOperator8.ttf" id="4_jf08m"]
+[ext_resource type="Script" uid="uid://pemhtvt2kfx2" path="res://scripts/UI/Pause/pause_skills.gd" id="7_dbw8q"]
+[ext_resource type="Script" uid="uid://b33um46klqiy" path="res://scenes/UI/pause menu/pause_status.gd" id="8_bk80l"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_riqys"]
+font = ExtResource("3_u2bdk")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhunq"]
+atlas = ExtResource("4_dbw8q")
+region = Rect2(144, 112, 16, 16)
 
 [sub_resource type="LabelSettings" id="LabelSettings_bhunq"]
 font = ExtResource("4_jf08m")
 font_size = 50
+
+[sub_resource type="LabelSettings" id="LabelSettings_tukld"]
+font = ExtResource("4_jf08m")
+font_size = 60
+
+[sub_resource type="LabelSettings" id="LabelSettings_3a551"]
+font = ExtResource("4_jf08m")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_61ot5"]
+font = ExtResource("4_jf08m")
+font_size = 30
 
 [node name="PauseMenu" type="Control" unique_id=1550412736]
 process_mode = 3
@@ -70,33 +94,334 @@ layout_mode = 2
 theme = ExtResource("1_67lsw")
 text = "Leave"
 
+[node name="Gold" type="Panel" parent="ButtonsAndHeroes/Button Containers" unique_id=416742542]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 10
+theme = ExtResource("1_67lsw")
+
+[node name="Label" type="Label" parent="ButtonsAndHeroes/Button Containers/Gold" unique_id=867417650]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_riqys")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="ButtonsAndHeroes/Button Containers/Gold" unique_id=100447816]
+position = Vector2(49, 50)
+scale = Vector2(4.65625, 4.65625)
+texture = SubResource("AtlasTexture_bhunq")
+
 [node name="Party Members" type="HBoxContainer" parent="ButtonsAndHeroes" unique_id=883219532]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="InfoContainer" type="PanelContainer" parent="ButtonsAndHeroes/Party Members" unique_id=1335340192]
+[node name="ItemsPanel" type="PanelContainer" parent="ButtonsAndHeroes/Party Members" unique_id=1335340192]
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
+script = ExtResource("3_jf08m")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/InfoContainer" unique_id=1710625978]
+[node name="VBoxContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/ItemsPanel" unique_id=1710625978]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="ButtonsAndHeroes/Party Members/InfoContainer/VBoxContainer" unique_id=1047566671]
+[node name="Label3" type="Label" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer" unique_id=1388365222]
+custom_minimum_size = Vector2(0, 200)
 layout_mode = 2
+text = "Inventário"
 label_settings = SubResource("LabelSettings_bhunq")
+vertical_alignment = 2
 
-[node name="Label2" type="Label" parent="ButtonsAndHeroes/Party Members/InfoContainer/VBoxContainer" unique_id=1811150360]
+[node name="CategoryButtons" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer" unique_id=2021529219]
+custom_minimum_size = Vector2(0, 80)
 layout_mode = 2
-label_settings = SubResource("LabelSettings_bhunq")
 
-[node name="Label3" type="Label" parent="ButtonsAndHeroes/Party Members/InfoContainer/VBoxContainer" unique_id=1388365222]
+[node name="All" type="Button" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons" unique_id=97616885]
 layout_mode = 2
-text = "Items disponíveis"
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "All"
+
+[node name="Combat" type="Button" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons" unique_id=17739322]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Combat
+"
+
+[node name="Food" type="Button" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons" unique_id=266621510]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Food
+"
+
+[node name="Materials" type="Button" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons" unique_id=56139632]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Materials"
+
+[node name="KeyItems" type="Button" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons" unique_id=502591362]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Key Items"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer" unique_id=791388940]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemsContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/ScrollContainer" unique_id=1640782085]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SkillsPanel" type="PanelContainer" parent="ButtonsAndHeroes/Party Members" unique_id=1282045052]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("7_dbw8q")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/SkillsPanel" unique_id=1903441294]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer" unique_id=1990430071]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+text = "Skills"
 label_settings = SubResource("LabelSettings_bhunq")
+vertical_alignment = 2
+
+[node name="CategoryButtons" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer" unique_id=153997683]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="All" type="Button" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons" unique_id=1761429363]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "All"
+
+[node name="Offensive" type="Button" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons" unique_id=177252153]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Offensive"
+
+[node name="Recovery" type="Button" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons" unique_id=1017665713]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Recovery"
+
+[node name="Buff" type="Button" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons" unique_id=1120235324]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_67lsw")
+text = "Buff"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer" unique_id=1135857824]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SkillsContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/ScrollContainer" unique_id=510279953]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StatusPanel" type="PanelContainer" parent="ButtonsAndHeroes/Party Members" unique_id=905014807]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("8_bk80l")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel" unique_id=330507747]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer" unique_id=241664860]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "[HERO_NAME]"
+label_settings = SubResource("LabelSettings_tukld")
+vertical_alignment = 2
+
+[node name="Level" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer" unique_id=72828809]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "LEVEL: [VALUE]"
+label_settings = SubResource("LabelSettings_3a551")
+vertical_alignment = 2
+
+[node name="Experience" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer" unique_id=175493975]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Experience: [VALUE] / [ MAX_VALUE]"
+label_settings = SubResource("LabelSettings_3a551")
+vertical_alignment = 2
+
+[node name="AttributesContainer" type="VBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer" unique_id=89873153]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StrContainer" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer" unique_id=1622602384]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="AttributeName" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/StrContainer" unique_id=1564983626]
+custom_minimum_size = Vector2(308, 31)
+custom_maximum_size = Vector2(308, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Strength:"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ActualValue" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/StrContainer" unique_id=1931943158]
+custom_minimum_size = Vector2(254, 31)
+custom_maximum_size = Vector2(254, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="DefContainer" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer" unique_id=135768183]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="AttributeName" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/DefContainer" unique_id=1222442771]
+custom_minimum_size = Vector2(308, 31)
+custom_maximum_size = Vector2(308, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Defense:"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ActualValue" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/DefContainer" unique_id=259195965]
+custom_minimum_size = Vector2(254, 31)
+custom_maximum_size = Vector2(254, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="IntContainer" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer" unique_id=1902580078]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="AttributeName" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/IntContainer" unique_id=509063987]
+custom_minimum_size = Vector2(308, 31)
+custom_maximum_size = Vector2(308, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Intelligence:"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ActualValue" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/IntContainer" unique_id=1659727186]
+custom_minimum_size = Vector2(254, 31)
+custom_maximum_size = Vector2(254, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="AgiContainer" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer" unique_id=1478947884]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="AttributeName" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/AgiContainer" unique_id=2100608676]
+custom_minimum_size = Vector2(308, 31)
+custom_maximum_size = Vector2(308, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Agility:"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ActualValue" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/AgiContainer" unique_id=863760948]
+custom_minimum_size = Vector2(254, 31)
+custom_maximum_size = Vector2(254, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ConContainer" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer" unique_id=282564554]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="AttributeName" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/ConContainer" unique_id=1263450592]
+custom_minimum_size = Vector2(308, 31)
+custom_maximum_size = Vector2(308, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Constitution:"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ActualValue" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/ConContainer" unique_id=1292953966]
+custom_minimum_size = Vector2(254, 31)
+custom_maximum_size = Vector2(254, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="DexContainer" type="HBoxContainer" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer" unique_id=463788536]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="AttributeName" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/DexContainer" unique_id=168085270]
+custom_minimum_size = Vector2(308, 31)
+custom_maximum_size = Vector2(308, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Dexterity:"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
+
+[node name="ActualValue" type="Label" parent="ButtonsAndHeroes/Party Members/StatusPanel/VBoxContainer/AttributesContainer/DexContainer" unique_id=1608039218]
+custom_minimum_size = Vector2(254, 31)
+custom_maximum_size = Vector2(254, 31)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "[VALUE]"
+label_settings = SubResource("LabelSettings_61ot5")
+horizontal_alignment = 1
 
 [connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Equip" to="." method="_on_equip_toggled"]
 [connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Skills" to="." method="_on_skills_toggled"]
 [connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Items" to="." method="_on_items_toggled"]
 [connection signal="toggled" from="ButtonsAndHeroes/Button Containers/Status" to="." method="_on_status_toggled"]
 [connection signal="pressed" from="ButtonsAndHeroes/Button Containers/Leave" to="." method="_on_leave_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons/All" to="ButtonsAndHeroes/Party Members/ItemsPanel" method="_on_all_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons/Combat" to="ButtonsAndHeroes/Party Members/ItemsPanel" method="_on_combat_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons/Food" to="ButtonsAndHeroes/Party Members/ItemsPanel" method="_on_food_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons/Materials" to="ButtonsAndHeroes/Party Members/ItemsPanel" method="_on_materials_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/ItemsPanel/VBoxContainer/CategoryButtons/KeyItems" to="ButtonsAndHeroes/Party Members/ItemsPanel" method="_on_key_items_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons/All" to="ButtonsAndHeroes/Party Members/SkillsPanel" method="_on_all_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons/Offensive" to="ButtonsAndHeroes/Party Members/SkillsPanel" method="_on_offensive_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons/Recovery" to="ButtonsAndHeroes/Party Members/SkillsPanel" method="_on_recovery_pressed"]
+[connection signal="pressed" from="ButtonsAndHeroes/Party Members/SkillsPanel/VBoxContainer/CategoryButtons/Buff" to="ButtonsAndHeroes/Party Members/SkillsPanel" method="_on_buff_pressed"]

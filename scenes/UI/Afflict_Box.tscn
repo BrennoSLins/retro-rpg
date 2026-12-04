@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cvpo0lymlpusm"]
+
+[ext_resource type="Script" uid="uid://slawjytrnfhu" path="res://scripts/UI/afflict_box.gd" id="1_rndgs"]
+[ext_resource type="Texture2D" uid="uid://durgvnyaemgi5" path="res://assets/icons/skills.png" id="2_kgty8"]
+[ext_resource type="FontFile" uid="uid://cq3r4m8de71di" path="res://fonts/PixelOperator8-Bold.ttf" id="3_cfi1g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_riqys"]
+atlas = ExtResource("2_kgty8")
+region = Rect2(32, 320, 16, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bhunq"]
+font = ExtResource("3_cfi1g")
+font_size = 14
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="AfflictBox" type="Control" unique_id=99220100]
+custom_minimum_size = Vector2(31, 29)
+layout_mode = 3
+anchor_right = 0.016145833
+anchor_bottom = 0.026851851
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rndgs")
+
+[node name="AfflictTexture" type="TextureRect" parent="." unique_id=833911936]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_riqys")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TurnsLabel" type="Label" parent="." unique_id=1151491829]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.61290324
+anchor_top = 0.5287356
+anchor_right = 1.032258
+anchor_bottom = 1.0229884
+offset_right = -1.0
+offset_bottom = -0.33333015
+text = "9"
+label_settings = SubResource("LabelSettings_bhunq")
+metadata/_edit_use_anchors_ = true

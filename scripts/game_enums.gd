@@ -9,6 +9,26 @@ enum TargetType {
 	SELF
 }
 
+enum Elements {
+	PHYS,
+	FIRE,
+	ICE,
+	ELEC,
+	WIND,
+	LIGHT,
+	DARK,
+	ETHER
+}
+
+enum BattleState {
+	PLAYER_TURN,
+	SELECTING_ACTION,
+	SELECTING_TARGET,
+	ENEMY_TURN,
+	VICTORY,
+	DEFEAT
+}
+
 enum ItemType {
 	FOOD_ITEM,
 	COMBAT_ITEM,
@@ -16,6 +36,12 @@ enum ItemType {
 	CRAFTING_MATERIAL,
 }
 
+enum ItemBehavior {
+	DAMAGE,
+	HEAL,
+	BUFF,
+	NON_COMBAT
+}
 enum CharacterStats {
 	HP,
 	MP

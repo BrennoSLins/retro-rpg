@@ -22,10 +22,9 @@ func _ready():
 	#Appends Zagreus
 	party.append(preload("uid://res50yns2mc7"))
 	#Appends Linky
-	#party.append(preload("uid://csg83k2bqwaot"))
-	
-	# Connect player visibility signal to function
-
+	party.append(preload("uid://csg83k2bqwaot"))
+	#Appends Katty
+	party.append(preload("uid://c4ifpo8td22g3"))
 	
 	#Loop through and build active party
 	for hero in party:

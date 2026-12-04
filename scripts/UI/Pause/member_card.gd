@@ -23,7 +23,6 @@ extends Control
 @onready var button: Button = $Button
 var data : HeroData
 
-
 func set_data(hero: HeroData, hero_status: Dictionary):
 	# Sets data from HeroData
 	image.texture = hero.ui_img

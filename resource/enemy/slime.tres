@@ -2,9 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cduqbfw6wbge7" path="res://scripts/resources/enemy_data.gd" id="1_10tcd"]
 [ext_resource type="Script" uid="uid://svei1ioii5yn" path="res://scripts/resources/item_data.gd" id="1_sd0ex"]
-[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_mfd5x"]
-[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="3_sd0ex"]
+[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="3_4i7m8"]
+[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/attacks/physical/normalattack.tres" id="3_sd0ex"]
 [ext_resource type="Texture2D" uid="uid://15jetgskp0pg" path="res://assets/sprites/enemies/slimepixelart.png" id="4_mfd5x"]
+[ext_resource type="Resource" uid="uid://dmb01rj5glg53" path="res://resource/skills/attacks/magic/bufu.tres" id="5_4i7m8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_60byn"]
 atlas = ExtResource("4_mfd5x")
@@ -17,12 +18,14 @@ sprite = SubResource("AtlasTexture_60byn")
 basehp = 10.0
 basemp = 15.0
 attributes = {
-0: 2,
+0: 3,
 1: 1,
-2: 1,
+2: 3,
 3: 1,
 4: 1,
 5: 1
 }
-skills = Array[ExtResource("2_mfd5x")]([ExtResource("3_sd0ex")])
+skills = Array[ExtResource("3_4i7m8")]([ExtResource("3_sd0ex"), ExtResource("5_4i7m8")])
+resist = Array[int]([2])
+weakness = Array[int]([1])
 metadata/_custom_type_script = "uid://cduqbfw6wbge7"

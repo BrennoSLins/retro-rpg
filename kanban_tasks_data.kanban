@@ -61,7 +61,7 @@
 				},
 				{
 					"details": "Fix more than 4 item display in combat",
-					"done": false
+					"done": true
 				}
 			]
 		},
@@ -73,14 +73,26 @@
 			"steps": [
 				{
 					"details": "Guard functionality",
-					"done": false
+					"done": true
 				},
 				{
 					"details": "Better skills",
-					"done": false
+					"done": true
 				},
 				{
 					"details": "Fix button locks",
+					"done": true
+				},
+				{
+					"details": "Fix leftover buffs\n\nSe os players tiverem buffs ativos e vencerem, não tem nada que reduza os atributos deles de volta.",
+					"done": false
+				},
+				{
+					"details": "Handle multiple buffs",
+					"done": false
+				},
+				{
+					"details": "Make multiple-target buff",
 					"done": false
 				}
 			]
@@ -129,7 +141,7 @@
 				},
 				{
 					"details": "Buff/debuff system",
-					"done": false
+					"done": true
 				},
 				{
 					"details": "Level system",

@@ -26,8 +26,6 @@ func _ready() -> void:
 	# Makes current world invisible
 	for child in world.get_children():
 		child.visible = false
-	
-
 
 func set_scenario(scenario_data: Dictionary):
 	selected_route = scenario_data

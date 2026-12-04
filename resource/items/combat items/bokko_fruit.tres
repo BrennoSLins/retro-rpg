@@ -9,6 +9,7 @@ name = "Fruta Bokko"
 description = "Uma fruta que estimula mana blah blah blah"
 sprite = ExtResource("2_hwwfk")
 itemtype = 1
+behavior = 1
 stats = 1
 value = 10
 targettype = 4

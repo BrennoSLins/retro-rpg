@@ -79,12 +79,12 @@ func set_data(herodata: HeroData):
 	
 	# Attributes values set loop
 	for attribute in herodata.attributes:
-		var att_initials = GameEnums.CharacterAttributes.keys()[current_att].left(3).to_lower()
+		var att_initials = Genum.CharacterAttributes.keys()[current_att].left(3).to_lower()
 		print(att_initials)
 		var node = get(att_initials + "_actual")
 		node.text = str(herodata.attributes[current_att])
 		
-		current_att = (current_att + 1) % GameEnums.CharacterAttributes.size()
+		current_att = (current_att + 1) % Genum.CharacterAttributes.size()
 	
 	var lvlup : bool = herodata.check_lvlup()
 	
@@ -100,7 +100,7 @@ func _on_increase_butt_pressed(button: BaseButton) -> void:
 	# Identifies increase button and attribute
 	var is_increase = button.name.ends_with("IncreaseButt")
 	var att_initials = button.name.left(3).to_upper()
-	var att_index = GameEnums.CharacterAttributes.keys().find(att_initials)
+	var att_index = Genum.CharacterAttributes.keys().find(att_initials)
 	
 	# Label nodes variables
 	var node_actual = get(att_initials.to_lower() + "_actual")
@@ -141,7 +141,7 @@ func _on_decrease_butt_pressed(button: BaseButton) -> void:
 	# Identifies increase button and attribute
 	var is_increase = button.name.ends_with("IncreaseButt")
 	var att_initials = button.name.left(3).to_upper()
-	var att_index = GameEnums.CharacterAttributes.keys().find(att_initials)
+	var att_index = Genum.CharacterAttributes.keys().find(att_initials)
 	print(att_index)
 	
 	# Label nodes variables

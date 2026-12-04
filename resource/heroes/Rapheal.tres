@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://b17wrxdg7mjbl" path="res://scripts/resources/hero_data.gd" id="1_nmexe"]
 [ext_resource type="Texture2D" uid="uid://ddcn2ravaen2x" path="res://assets/sprites/characters/heroes/RaphealMugshot.png" id="1_y6shx"]
-[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_wnsuw"]
-[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/normalattack.tres" id="3_qmvpo"]
+[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="3_c4us2"]
+[ext_resource type="Resource" uid="uid://e8k4srjya8in" path="res://resource/skills/attacks/physical/normalattack.tres" id="3_qmvpo"]
 [ext_resource type="Texture2D" uid="uid://uphx5tp7ajer" path="res://assets/sprites/characters/heroes/RaphealSpriteSheet.png" id="3_wnsuw"]
-[ext_resource type="Resource" uid="uid://dv04bkn20doqe" path="res://resource/skills/moonslice.tres" id="4_tlaph"]
+[ext_resource type="Resource" uid="uid://dv04bkn20doqe" path="res://resource/skills/attacks/physical/moonslice.tres" id="4_tlaph"]
 [ext_resource type="Texture2D" uid="uid://bc8ev6od4ndjf" path="res://assets/sprites/characters/heroes/RaphealUI.png" id="7_c4us2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vajjd"]
@@ -32,5 +32,7 @@ attributes = {
 4: 1,
 5: 1
 }
-skills = Array[ExtResource("2_wnsuw")]([ExtResource("3_qmvpo"), ExtResource("4_tlaph")])
+skills = Array[ExtResource("3_c4us2")]([ExtResource("3_qmvpo"), ExtResource("4_tlaph")])
+resist = Array[int]([5])
+weakness = Array[int]([6])
 metadata/_custom_type_script = "uid://b17wrxdg7mjbl"

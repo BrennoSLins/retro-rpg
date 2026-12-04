@@ -1,10 +1,10 @@
 [gd_resource type="Resource" script_class="HeroData" format=3 uid="uid://res50yns2mc7"]
 
 [ext_resource type="Script" uid="uid://b17wrxdg7mjbl" path="res://scripts/resources/hero_data.gd" id="1_82p0q"]
-[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_02exn"]
-[ext_resource type="Resource" uid="uid://dwbt8k8kyyo07" path="res://resource/skills/magicattack.tres" id="3_kdeqf"]
+[ext_resource type="Script" uid="uid://bfl54pt607ekb" path="res://scripts/resources/skill_data.gd" id="2_kdeqf"]
+[ext_resource type="Resource" uid="uid://dwbt8k8kyyo07" path="res://resource/skills/attacks/magic/magicattack.tres" id="3_kdeqf"]
 [ext_resource type="Texture2D" uid="uid://bk8chk2ax5yvk" path="res://assets/sprites/characters/heroes/ZagreusSpriteSheet.png" id="3_oltdg"]
-[ext_resource type="Resource" uid="uid://bdmsj75eb3kmt" path="res://resource/skills/fireball.tres" id="4_3k0pg"]
+[ext_resource type="Resource" uid="uid://bdmsj75eb3kmt" path="res://resource/skills/attacks/magic/agi.tres" id="4_3k0pg"]
 [ext_resource type="Texture2D" uid="uid://b8lgqlyqqj5ow" path="res://assets/sprites/characters/heroes/ZagreusUI.png" id="6_kdeqf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xtr54"]
@@ -26,5 +26,5 @@ attributes = {
 4: 1,
 5: 1
 }
-skills = Array[ExtResource("2_02exn")]([ExtResource("3_kdeqf"), ExtResource("4_3k0pg")])
+skills = Array[ExtResource("2_kdeqf")]([ExtResource("3_kdeqf"), ExtResource("4_3k0pg")])
 metadata/_custom_type_script = "uid://b17wrxdg7mjbl"
